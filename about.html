@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من أنا | احمد البيه — مصمم ومطور ويب ومصمم جرافيك</title>
+  <meta name="description" content="تعرّف على خبرة احمد البيه في تصميم وتطوير مواقع الويب وتصميم الهويات البصرية والمطبوعات، ومهاراته ومنهجية عمله والأدوات التي يستخدمها.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+  <!-- ==================== الترويسة ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container container--wide site-header__inner">
+      <a href="index.html" class="brand" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4" width="16" height="16" stroke="currentColor" stroke-width="2.4"/>
+            <rect x="12" y="4" width="8" height="8" fill="#315EFB"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">احمد البيه</span>
+          <span class="brand__role">ويب &amp; جرافيك مطبوعات</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">الرئيسية</a></li>
+          <li><a href="about.html" class="site-nav__link">من أنا</a></li>
+          <li><a href="portfolio.html" class="site-nav__link">الأعمال</a></li>
+          <li><a href="contact.html" class="site-nav__link">تواصل معي</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm site-header__cta">
+          ابدأ مشروعك
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+        <button type="button" class="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="فتح قائمة التنقل">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- قائمة الجوال -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="قائمة الموقع">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand__name" style="color: var(--color-offwhite);">القائمة</span>
+          <button type="button" class="mobile-drawer__close" data-drawer-close aria-label="إغلاق القائمة">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <nav class="mobile-drawer__nav" aria-label="قائمة الجوال">
+          <a href="index.html" class="mobile-drawer__link"><span>الرئيسية</span><span class="mono-index">01</span></a>
+          <a href="about.html" class="mobile-drawer__link"><span>من أنا</span><span class="mono-index">02</span></a>
+          <a href="portfolio.html" class="mobile-drawer__link"><span>الأعمال</span><span class="mono-index">03</span></a>
+          <a href="contact.html" class="mobile-drawer__link"><span>تواصل معي</span><span class="mono-index">04</span></a>
+        </nav>
+      </div>
+      <div class="mobile-drawer__footer">
+        <p class="mobile-drawer__note">هل لديك مشروع جاهز أو فكرة أولية؟ يسعدني سماع التفاصيل.</p>
+        <a href="#" data-whatsapp-link class="btn btn--whatsapp">تواصل عبر واتساب</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== المحتوى الرئيسي ==================== -->
+  <main id="main-content">
+
+    <!-- ترويسة الصفحة -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__meta" data-reveal="fade">
+          <span class="mono-index">ABOUT / 02</span>
+          <span class="section-header__line"></span>
+          <span>نبذة عني وخبرتي</span>
+        </div>
+        <h1 class="page-hero__title" data-reveal data-reveal-delay="1">
+          أجمع بين دقة المطور وذوق المصمم التحريري<span class="accent-dot"></span>
+        </h1>
+        <p class="page-hero__desc" data-reveal data-reveal-delay="2">
+          رحلتي بدأت من شغف الورق والطباعة، وتوسعت إلى بناء مواقع وتجارب رقمية حديثة متقنة الكود وسريعة الأداء.
+        </p>
+      </div>
+    </section>
+
+    <!-- المقدمة المهنية والصورة والأرقام -->
+    <section class="section">
+      <div class="container">
+        <div class="about-intro">
+          <div class="about-intro__body" data-reveal>
+            <p class="about-intro__lead">
+              أنا احمد البيه، مصمم ومطور مواقع ويب ومصمم جرافيك متخصص في الهويات البصرية والمطبوعات الفاخرة.
+            </p>
+            <p>
+              أعمل مع الشركات، الاستوديوهات، ورواد الأعمال على تحويل الأفكار المعقدة إلى تجارب بصرية واضحة ومؤثرة — سواء كانت موقعاً مؤسسياً، متجراً إلكترونياً، هوية بصرية كاملة، بروفايل شركة مطبوعاً، أو تغليف منتج يترك انطباعاً ملموساً لا يُنسى.
+            </p>
+            <p>
+              الميزة الأساسية التي أقدّمها هي توحيد الرؤية بين العالم الرقمي والمطبوع. فالموقع الإلكتروني الذي أبنيه يتحدث بنفس اللغة البصرية للكروت الشخصية والملفات التعريفية والعبوات، مما يمنح علامتك التجارية تماسكاً واحترافية عالية أمام جمهورك.
+            </p>
+            <p>
+              أعتمد في كل مشروع على البساطة الواثقة، الوضوح التايبوجرافي للخط العربي، والتوازن الفراغي المدروس، مع الالتزام الكامل بأفضل ممارسات الأداء، التوافق مع الجوال، وسهولة الوصول.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 0.75rem;">
+              <a href="portfolio.html" class="btn btn--primary">
+                استعرض أعمالي
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </a>
+              <a href="contact.html" class="btn btn--outline">تواصل معي</a>
+            </div>
+          </div>
+
+          <figure class="about-intro__photo" data-reveal="scale" data-reveal-delay="1">
+            <img
+              src="assets/images/proj-print-cards.jpg"
+              alt="تفاصيل حرفة الطباعة والتصميم في كروت شخصية قطنية فاخرة"
+              width="1200"
+              height="900"
+            >
+          </figure>
+        </div>
+
+        <div class="metrics-strip" data-reveal>
+          <div class="metric-item">
+            <span class="metric-item__num">09+</span>
+            <span class="metric-item__label">سنوات في التصميم والتطوير</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-item__num">85+</span>
+            <span class="metric-item__label">مشروع رقمي ومطبوع منجز</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-item__num">40+</span>
+            <span class="metric-item__label">هوية بصرية وبروفايل شركة</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-item__num">100%</span>
+            <span class="metric-item__label">تركيز على الجودة والتفاصيل</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات والخبرات -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-header__meta">
+              <span class="mono-index">01</span>
+              <span class="section-header__line"></span>
+              <span class="section-header__eyebrow">المهارات والخبرات</span>
+            </div>
+            <h2 class="section-header__title">تكامل عملي بين التخصصين</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group" data-reveal data-reveal-delay="1">
+            <h3 class="skill-group__title">
+              <span>تصميم وتطوير الويب</span>
+              <span class="mono-index" style="color: var(--color-text-muted);">WEB</span>
+            </h3>
+            <div class="skill-bars" id="skills-web"></div>
+          </div>
+
+          <div class="skill-group skill-group--accent" data-reveal data-reveal-delay="2">
+            <h3 class="skill-group__title">
+              <span>الجرافيك والهويات والمطبوعات</span>
+              <span class="mono-index" style="color: var(--color-blue);">PRINT</span>
+            </h3>
+            <div class="skill-bars" id="skills-print"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- منهجية العمل (Design & Development Process) -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-header__meta">
+              <span class="mono-index" style="color: #93B0FF;">02</span>
+              <span class="section-header__line"></span>
+              <span class="section-header__eyebrow">منهجية العمل</span>
+            </div>
+            <h2 class="section-header__title">خطوات واضحة من الفكرة إلى التسليم</h2>
+            <p class="section-header__desc">
+              أتبع عملية منظمة تمنحك شفافية كاملة في كل مرحلة، وتضمن وصول المشروع إلى النتيجة المطلوبة بدقة وثقة.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-list" id="process-list"></div>
+      </div>
+    </section>
+
+    <!-- البرامج والتقنيات المستخدمة -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-header__meta">
+              <span class="mono-index">03</span>
+              <span class="section-header__line"></span>
+              <span class="section-header__eyebrow">الأدوات والتقنيات</span>
+            </div>
+            <h2 class="section-header__title">البرامج والتقنيات التي أعتمد عليها</h2>
+          </div>
+        </div>
+
+        <div class="tools-grid" id="tools-grid"></div>
+      </div>
+    </section>
+
+    <!-- دعوة التواصل -->
+    <section class="cta-banner">
+      <div class="cta-banner__grid-deco" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-banner__inner">
+          <div data-reveal>
+            <span class="cta-banner__eyebrow">
+              <span class="accent-dot" style="margin: 0;"></span>
+              لنعمل معاً
+            </span>
+            <h2 class="cta-banner__title">جاهز لبناء حضورك القادم بلمسة مختلفة؟</h2>
+            <p class="cta-banner__desc">
+              شاركني نبذة عن مشروعك وسأساعدك في رسم المسار الأنسب للتصميم والتنفيذ.
+            </p>
+          </div>
+          <div class="cta-banner__actions" data-reveal data-reveal-delay="1">
+            <a href="#" data-whatsapp-link class="btn btn--whatsapp btn--lg">تواصل عبر واتساب</a>
+            <a href="contact.html" class="btn btn--outline-light btn--lg">انتقل لصفحة التواصل</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== التذييل ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand site-footer__brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="4" width="16" height="16" stroke="currentColor" stroke-width="2.5"/>
+                <rect x="12" y="4" width="8" height="8" fill="#315EFB"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">احمد البيه</span>
+              <span class="brand__role">تصميم وتطوير ويب · جرافيك مطبوعات</span>
+            </span>
+          </a>
+          <p class="site-footer__summary">
+            أساعد الشركات ورواد الأعمال على بناء مواقع ويب سريعة وهويات بصرية ومطبوعات راقية تترك انطباعاً دائماً.
+          </p>
+          <div class="footer-socials" data-footer-socials aria-label="حسابات التواصل الاجتماعي"></div>
+        </div>
+
+        <div>
+          <h3 class="site-footer__heading">الصفحات</h3>
+          <ul class="site-footer__list">
+            <li><a href="index.html" class="site-footer__link">الرئيسية</a></li>
+            <li><a href="about.html" class="site-footer__link">من أنا</a></li>
+            <li><a href="portfolio.html" class="site-footer__link">معرض الأعمال</a></li>
+            <li><a href="contact.html" class="site-footer__link">تواصل معي</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__heading">التخصصات</h3>
+          <ul class="site-footer__list">
+            <li><a href="portfolio.html?cat=web" class="site-footer__link">تصميم مواقع</a></li>
+            <li><a href="portfolio.html?cat=identity" class="site-footer__link">هويات بصرية</a></li>
+            <li><a href="portfolio.html?cat=print" class="site-footer__link">مطبوعات</a></li>
+            <li><a href="portfolio.html?cat=packaging" class="site-footer__link">تغليف</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__heading">التواصل المباشر</h3>
+          <ul class="site-footer__list">
+            <li><a href="mailto:ahmedwebsite49@gmail.com" data-profile-email class="site-footer__link" style="direction: ltr;">ahmedwebsite49@gmail.com</a></li>
+            <li><a href="#" data-whatsapp-link class="site-footer__link">محادثة واتساب مباشرة</a></li>
+            <li><span class="site-footer__link" style="color: var(--color-soft-gray); direction: ltr;" data-profile-phone>0504187428</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-current-year>2026</span> احمد البيه. جميع الحقوق محفوظة.</p>
+        <button type="button" class="back-to-top" data-scroll-top>العودة للأعلى ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

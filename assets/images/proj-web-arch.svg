@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="bsh" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#171717" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#E9E7E0"/>
+  <!-- Architectural diagonal sunlight beam -->
+  <polygon points="0,0 520,0 260,900 0,900" fill="#F5F4F0" fill-opacity="0.55"/>
+
+  <!-- Minimal Browser Mockup -->
+  <g filter="url(#bsh)">
+    <rect x="115" y="95" width="970" height="710" rx="6" fill="#F5F4F0" stroke="#171717" stroke-opacity="0.14" stroke-width="2"/>
+  </g>
+  <!-- Browser Chrome -->
+  <rect x="115" y="95" width="970" height="44" rx="6" fill="#171717"/>
+  <rect x="115" y="125" width="970" height="14" fill="#171717"/>
+  <circle cx="148" cy="117" r="5" fill="#A1A1AA" fill-opacity="0.6"/>
+  <circle cx="168" cy="117" r="5" fill="#A1A1AA" fill-opacity="0.6"/>
+  <circle cx="188" cy="117" r="5" fill="#315EFB"/>
+  <rect x="410" y="109" width="380" height="16" rx="3" fill="#2A2A2A"/>
+
+  <!-- Website Header -->
+  <line x1="165" y1="205" x2="1035" y2="205" stroke="#171717" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="165" y="168" width="26" height="26" fill="#171717"/>
+  <rect x="178" y="168" width="13" height="13" fill="#315EFB"/>
+  <rect x="440" y="177" width="54" height="7" fill="#171717" fill-opacity="0.3"/>
+  <rect x="514" y="177" width="54" height="7" fill="#171717" fill-opacity="0.3"/>
+  <rect x="588" y="177" width="54" height="7" fill="#171717" fill-opacity="0.3"/>
+  <rect x="662" y="177" width="54" height="7" fill="#171717" fill-opacity="0.3"/>
+  <rect x="945" y="167" width="90" height="28" fill="#171717"/>
+
+  <!-- Website Hero Editorial Grid -->
+  <rect x="165" y="242" width="410" height="295" fill="#171717"/>
+  <!-- Abstract brutalist architectural planes inside hero photo block -->
+  <polygon points="165,537 375,320 575,537" fill="#2E2E2E"/>
+  <rect x="330" y="242" width="110" height="295" fill="#242424"/>
+  <line x1="330" y1="242" x2="330" y2="537" stroke="#F5F4F0" stroke-opacity="0.15" stroke-width="2"/>
+  <rect x="195" y="272" width="54" height="54" fill="#315EFB"/>
+
+  <!-- Right Copy Block -->
+  <text x="1035" y="278" font-family="ui-monospace, monospace" font-size="14" fill="#315EFB" text-anchor="end" letter-spacing="2">ARCHITECTURE / 2026</text>
+  <rect x="665" y="305" width="370" height="28" fill="#171717"/>
+  <rect x="745" y="347" width="290" height="28" fill="#171717"/>
+  <rect x="695" y="405" width="340" height="9" fill="#171717" fill-opacity="0.28"/>
+  <rect x="745" y="427" width="290" height="9" fill="#171717" fill-opacity="0.22"/>
+  <rect x="795" y="449" width="240" height="9" fill="#171717" fill-opacity="0.22"/>
+  <rect x="875" y="492" width="160" height="44" fill="#315EFB"/>
+  <rect x="705" y="492" width="150" height="44" fill="none" stroke="#171717" stroke-width="1.5"/>
+
+  <!-- Lower 3-column architectural project row -->
+  <line x1="165" y1="585" x2="1035" y2="585" stroke="#171717" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="165" y="612" width="272" height="125" fill="#DCD9D0"/>
+  <polygon points="165,737 265,642 355,737" fill="#171717" fill-opacity="0.14"/>
+  <rect x="165" y="752" width="150" height="11" fill="#171717"/>
+  <rect x="165" y="772" width="90" height="7" fill="#315EFB"/>
+
+  <rect x="464" y="612" width="272" height="125" fill="#171717"/>
+  <rect x="524" y="642" width="152" height="95" fill="#2A2A2A"/>
+  <rect x="598" y="642" width="4" height="95" fill="#F5F4F0" fill-opacity="0.3"/>
+  <rect x="464" y="752" width="168" height="11" fill="#171717"/>
+  <rect x="464" y="772" width="90" height="7" fill="#315EFB"/>
+
+  <rect x="763" y="612" width="272" height="125" fill="#DCD9D0"/>
+  <rect x="763" y="612" width="120" height="125" fill="#315EFB" fill-opacity="0.9"/>
+  <circle cx="955" cy="674" r="38" fill="#171717" fill-opacity="0.16"/>
+  <rect x="763" y="752" width="142" height="11" fill="#171717"/>
+  <rect x="763" y="772" width="90" height="7" fill="#315EFB"/>
+</svg>

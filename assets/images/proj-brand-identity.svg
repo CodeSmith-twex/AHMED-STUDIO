@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#171717" flood-opacity="0.14"/>
+    </filter>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#171717" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#ECEAE3"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+
+  <!-- Main identity guidelines sheet -->
+  <g filter="url(#sh)">
+    <rect x="110" y="95" width="620" height="710" fill="#F5F4F0" stroke="#171717" stroke-opacity="0.12" stroke-width="2"/>
+  </g>
+  <rect x="155" y="140" width="530" height="2" fill="#171717"/>
+  <text x="155" y="192" font-family="ui-monospace, monospace" font-size="16" font-weight="600" fill="#171717" letter-spacing="3">BRAND SYSTEM / 01</text>
+  <text x="685" y="192" font-family="ui-monospace, monospace" font-size="16" fill="#52525B" text-anchor="end">2026</text>
+
+  <!-- Geometric logo mark construction -->
+  <rect x="155" y="250" width="260" height="260" fill="#171717"/>
+  <circle cx="285" cy="380" r="82" fill="none" stroke="#F5F4F0" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.35"/>
+  <rect x="225" y="320" width="120" height="120" fill="none" stroke="#F5F4F0" stroke-width="10"/>
+  <rect x="285" y="320" width="60" height="60" fill="#315EFB"/>
+  <line x1="155" y1="380" x2="415" y2="380" stroke="#F5F4F0" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="285" y1="250" x2="285" y2="510" stroke="#F5F4F0" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Color specification blocks -->
+  <rect x="445" y="250" width="240" height="80" fill="#171717"/>
+  <text x="465" y="298" font-family="ui-monospace, monospace" font-size="15" fill="#F5F4F0">#171717</text>
+  <rect x="445" y="340" width="240" height="80" fill="#315EFB"/>
+  <text x="465" y="388" font-family="ui-monospace, monospace" font-size="15" fill="#FFFFFF">#315EFB</text>
+  <rect x="445" y="430" width="240" height="80" fill="#A1A1AA"/>
+  <text x="465" y="478" font-family="ui-monospace, monospace" font-size="15" fill="#171717">#A1A1AA</text>
+
+  <!-- Typography scale wireframe -->
+  <rect x="155" y="560" width="530" height="1" fill="#171717" fill-opacity="0.18"/>
+  <rect x="155" y="595" width="380" height="34" fill="#171717"/>
+  <rect x="155" y="648" width="490" height="12" fill="#171717" fill-opacity="0.25"/>
+  <rect x="155" y="674" width="440" height="12" fill="#171717" fill-opacity="0.2"/>
+  <rect x="155" y="700" width="320" height="12" fill="#171717" fill-opacity="0.2"/>
+  <text x="155" y="762" font-family="ui-monospace, monospace" font-size="13" fill="#52525B" letter-spacing="2">GRID: 12 COL · MARGIN 48PX · CMYK READY</text>
+
+  <!-- Floating stationery cards on the right -->
+  <g filter="url(#sh)">
+    <rect x="785" y="160" width="305" height="190" fill="#171717"/>
+    <rect x="818" y="196" width="38" height="38" fill="none" stroke="#F5F4F0" stroke-width="4"/>
+    <rect x="837" y="196" width="19" height="19" fill="#315EFB"/>
+    <rect x="818" y="294" width="140" height="7" fill="#F5F4F0" fill-opacity="0.8"/>
+    <rect x="818" y="311" width="90" height="5" fill="#A1A1AA" fill-opacity="0.7"/>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="785" y="390" width="305" height="190" fill="#315EFB"/>
+    <rect x="818" y="426" width="239" height="2" fill="#FFFFFF" fill-opacity="0.45"/>
+    <circle cx="937" cy="495" r="36" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="937" cy="495" r="10" fill="#FFFFFF"/>
+  </g>
+
+  <g filter="url(#sh)">
+    <rect x="785" y="620" width="305" height="185" fill="#F5F4F0" stroke="#171717" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="785" y="620" width="12" height="185" fill="#315EFB"/>
+    <rect x="828" y="660" width="160" height="14" fill="#171717"/>
+    <rect x="828" y="692" width="210" height="7" fill="#171717" fill-opacity="0.22"/>
+    <rect x="828" y="710" width="180" height="7" fill="#171717" fill-opacity="0.22"/>
+    <rect x="828" y="750" width="100" height="20" fill="#171717"/>
+  </g>
+</svg>
